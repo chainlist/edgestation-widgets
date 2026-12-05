@@ -1,0 +1,29 @@
+{
+	"updated": "2026-12-05T11:55:17.388Z",
+	"widgets": {
+		"pomodoro": {
+			"downloads": 7,
+			"released": "2026-11-15T17:53:55Z"
+		},
+		"jira": {
+			"downloads": 10,
+			"released": "2026-11-11T19:49:44Z"
+		},
+		"habits": {
+			"downloads": 12,
+			"released": "2026-11-11T21:10:34Z"
+		},
+		"game-news": {
+			"downloads": 15,
+			"released": "2026-11-11T22:29:12Z"
+		},
+		"stock-monitor": {
+			"downloads": 8,
+			"released": "2026-11-17T09:19:31Z"
+		},
+		"rss-reader": {
+			"downloads": 10,
+			"released": "2026-11-20T01:26:18Z"
+		}
+	}
+}
