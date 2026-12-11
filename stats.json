@@ -1,0 +1,45 @@
+{
+	"updated": "2026-12-11T19:30:31.282Z",
+	"widgets": {
+		"pomodoro": {
+			"downloads": 9,
+			"released": "2026-11-15T17:53:55Z"
+		},
+		"jira": {
+			"downloads": 12,
+			"released": "2026-11-11T19:49:44Z"
+		},
+		"habits": {
+			"downloads": 15,
+			"released": "2026-11-11T21:10:34Z"
+		},
+		"game-news": {
+			"downloads": 18,
+			"released": "2026-11-11T22:29:12Z"
+		},
+		"stock-monitor": {
+			"downloads": 11,
+			"released": "2026-11-17T09:19:31Z"
+		},
+		"rss-reader": {
+			"downloads": 14,
+			"released": "2026-11-20T01:26:18Z"
+		},
+		"ical-calendar": {
+			"downloads": 13,
+			"released": "2026-12-07T14:10:02Z"
+		},
+		"crosstalk": {
+			"downloads": 18,
+			"released": "2026-12-07T16:21:41Z"
+		},
+		"performance-vram": {
+			"downloads": 12,
+			"released": "2026-12-07T14:44:33Z"
+		},
+		"clock-enhanced": {
+			"downloads": 4,
+			"released": "2026-12-07T21:13:24Z"
+		}
+	}
+}
